@@ -1,2 +1,2 @@
 # Zahlenraten
-erstes projekt!
+Erstes Projekt mit C#.
